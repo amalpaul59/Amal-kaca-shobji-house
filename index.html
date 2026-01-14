@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <link rel="icon" href="images/home iconn.png">
+    <title>Amal Shoji House</title>
+    <style>
+             *{
+                margin: 0;
+                padding: 0;
+                box-sizing: border-box;
+             }
+               body{
+                   font-family: sans-serif;
+               }
+                .container{
+                      display: flex;
+                      justify-content: space-around;
+                      align-items: center;
+                      width: 100%;
+                      height: 100px;
+                      padding: 50px ;
+                      background-color: rgba(96, 28, 223, 0.671);
+                }
+                  .menu{
+                        color: blanchedalmond;
+                        font-size: 2rem;
+                  }
+                   .menu span{
+                            color: coral;
+                   }
+                   .container ul{
+                         display: flex;
+                         list-style: none;
+                        
+
+                         
+                   }
+                    .container ul li{
+                             padding: 10px 25px;
+                             text-align: right;
+                             
+                    }
+                    .container ul li a{
+                            text-decoration: none;
+                            color: antiquewhite;
+                            font-size: 1.2rem;
+                            
+                            
+                             
+                    }
+                     .container ul li a:hover{
+                             color: darkgray;
+                     }
+                     .btn{
+                          background-color: transparent;
+                          color: aliceblue;
+                          padding: 10px;
+                         text-align: center;
+                           font-size: 1.3rem;            
+                     }
+                     .food{
+                          display: grid;
+                          grid-template-columns: repeat(3,1fr);
+                          gap: 10px;
+                          width: 100%;
+                     }
+                     .food-item{
+                           border: 1px solid black;
+                           padding: 10px;
+                           border-radius: 10px;
+                          
+                     }
+                     .food img{
+                          width: 100%;
+                     }
+                     .food-item h2{
+                           margin: 10px;
+                     }
+                     .food-item p{
+                          margin: 5px;
+                          font: bold;
+                     }
+                     .food-item button{
+                        margin: 5px;
+                     }
+                     .footer{
+                       background: #691b9a80;
+                          color: white;
+                     padding-top: 40px;
+                   }
+
+                    .footer-container{
+                    display: flex;
+                    justify-content: space-between;
+                    padding: 0 60px;
+                    flex-wrap: wrap;
+                    }
+                    
+                    .footer-container div{
+                      width: 30%;
+                    }
+                    
+                    .footer h2 span{
+                      color: orange;
+                    }
+                    
+                    .footer h3{
+                      margin-bottom: 10px;
+                    }
+                    
+                    .footer p{
+                      font-size: 14px;
+                      line-height: 1.6;
+                    }
+                    
+                    .footer ul{
+                      list-style: none;
+                      padding: 0;
+                    }
+                    
+                    .footer ul li{
+                      margin-bottom: 8px;
+                    }
+                    
+                    .footer a{
+                      color: white;
+                      text-decoration: none;
+                      font-size: 14px;
+                    }
+                    
+                    .footer a:hover{
+                      color: darkgray;
+                    }
+                    
+                    .footer-bottom{
+                      text-align: center;
+                      padding: 15px;
+                      margin-top: 30px;
+                      background: #4a148c88;
+                      font-size: 14px;
+                    }
+                    
+    </style>
+</head>
+<body>
+    <div class="container">
+           <h2 class="menu">Amal 
+           <span>Paul</span> 
+           </h2>  
+           <ul >
+                <li><a href="">Home</a></li>
+                <li><a href="">about</a></li>
+                <li><a href="">service</a></li>
+                <li><a href="">contact</a></li>
+
+                 
+           </ul>
+           <button class="btn">Login</button>
+    </div>
+        <div class="food">
+             <div class="food-item">
+                <img src="images/FVFV09-1000.webp" alt="">
+                  <h2>Jhinga</h2>
+                  <p>Price: 1kg-BDT-60</p>
+                   <button>Buy Now</button>
+             </div>
+             <div class="food-item">
+                <img src="images/FVFV11-001.webp" alt="">
+                  <h2>Ful Copi</h2>
+                  <p>Price: 1kg-BDT-120</p>
+                   <button>Buy Now</button>
+             </div>
+             <div class="food-item">
+                <img src="images/FVFV20-1000.webp" alt="">
+                  <h2>Pepe</h2>
+                  <p>Price: 1kg-BDT-40</p>
+                   <button>Buy Now</button>
+             </div>
+             <div class="food-item">
+                <img src="images/images (1).jpg" alt="">
+                  <h2>Loti</h2>
+                  <p>Price:BDT-20</p>
+                   <button>Buy Now</button>
+             </div>
+             <div class="food-item">
+                <img src="images/images.jpg" alt="">
+                  <h2>Mula-shak</h2>
+                  <p>Price: 1kg-BDT-40</p>
+                   <button>Buy Now</button>
+             </div>
+             <div class="food-item">
+                <img src="images/images (2).jpg" alt="">
+                  <h2>Alu</h2>
+                  <p>Price: 1kg-BDT-25</p>
+                   <button>Buy Now</button>
+             </div>
+             <div class="food-item">
+                <img src="images/images (3).jpg" alt="">
+                  <h2>dheros</h2>
+                  <p>Price: 1kg-BDT-40</p>
+                   <button>Buy Now</button>
+             </div>
+             <div class="food-item">
+                <img src="images/images (4).jpg" alt="">
+                  <h2>Tomato</h2>
+                  <p>Price: 1kg-BDT-110</p>
+                   <button>Buy Now</button>
+             </div>
+             <div class="food-item">
+                <img src="images/kacha-morich-1.jpg" alt="">
+                  <h2>Kaca Moric</h2>
+                  <p>Price: 1kg-BDT-60</p>
+                   <button>Buy Now</button>
+             </div>
+             
+        </div>
+      <footer class="footer">
+         <div class="footer-container">
+       
+           <div class="footer-left">
+             <h2>Amal <span>Paul</span></h2>
+             <p>Learning web development and building modern websites.</p>
+           </div>
+       
+           <div class="footer-center">
+             <h3>Quick Links</h3>
+             <ul>
+               <li><a href="">Home</a></li>
+               <li><a href="">About</a></li>
+               <li><a href="">Service</a></li>
+               <li><a href="">Contact</a></li>
+             </ul>
+           </div>
+       
+           <div class="footer-right">
+             <h3>Social</h3>
+             <a href="">Facebook</a><br>
+             <a href="">GitHub</a><br>
+             <a href="">LinkedIn</a>
+           </div>
+       
+         </div>
+       
+         <div class="footer-bottom">
+           @ 2026 Amal Paul. All rights reserved.
+         </div>
+        </footer>
+
+</body>
+</html>
